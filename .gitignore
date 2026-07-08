@@ -1,0 +1,13 @@
+# Build-Ordner
+bin/
+obj/
+
+# Visual Studio Code
+.vscode/
+
+# Benutzerdateien
+*.user
+*.suo
+
+# Log-Dateien
+*.log
